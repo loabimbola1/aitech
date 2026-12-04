@@ -5,7 +5,7 @@ export const SITE_CONFIG = {
   url: "https://aitechified.com",
   ogImage: "/og-image.jpg",
   links: {
-    applicationForm: "https://forms.gle/KkrAeoz2JKLgqwD37",
+    applicationForm: "https://forms.gle/FnesosV76V2Z8kQ5A",
     whatsapp: "https://wa.me/2348129499438",
     email: "info@aitechified.com",
     instagram: "https://instagram.com/aitechified",
